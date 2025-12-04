@@ -1,4 +1,4 @@
-# NamaApp (GitHub Pages Ready, v2)
+# PAGARI (GitHub Pages Ready, v2)
 
 Static single-page app (React via CDN) — no build step needed.
 
